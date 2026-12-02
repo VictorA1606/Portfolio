@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Analysis of Functions
+title: Truss Bridge
 description: Class project with Graphs
 technologies:
-  - MATLAB
+  - Fusion360
   - Python
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/function-graph.png
