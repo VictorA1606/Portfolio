@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Truss Bridge
-description: Class project with Graphs
+description: Constructing a Working Bridge
 technologies:
   - Fusion360
   - Python
