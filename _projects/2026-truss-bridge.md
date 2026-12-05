@@ -18,7 +18,7 @@ The final bridge has a mass of 68.65 kg, a lowest factor of safety of 2.03, and 
 
 
 > 📄 ** Initial Sketches: ** 
-image: /assets/images/initial-design.png.jpg
+image: /assets/images/Initial-design.png.jpg
 > I chose the Pratt truss because of its ability to distribute vertical loads efficiently. Its longer diagonal members are primarily in tension, while its shorter vertical members are primarily in compression. This helps reduce the risk of buckling and allows for smaller member dimensions where possible. A Warren Truss Design wasn't considered for this project.
 
 This is how I solved the problem:
