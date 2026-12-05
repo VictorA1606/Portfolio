@@ -22,6 +22,7 @@ The final bridge has a mass of 68.65 kg, a lowest factor of safety of 2.03, and 
 > I chose the Pratt truss because of its ability to distribute vertical loads efficiently. Its longer diagonal members are primarily in tension, while its shorter vertical members are primarily in compression. This helps reduce the risk of buckling and allows for smaller member dimensions where possible. A Warren Truss Design wasn't considered for this project.
 
 > 📄 **Dimensioned Drawing**
+
 <img width="759" height="401" alt="Screenshot_5-12-2026_4125_" src="https://github.com/user-attachments/assets/0b3410c3-bc9f-4d54-b1a9-2d69be0e29b9" />
 
 The final design is a planar Pratt truss with a 12 m span, divided into six 2 m panels. The truss is 2.4 m tall, within the 2.0 to 3.0 m height limit. It has 14 joints and 25 members: the bottom chord (A to G), the top chord (H to N), vertical members, and inclined diagonals. The diagonals are 3,124 mm long and sit at about 50.2° from the horizontal. The bridge uses two identical trusses spaced 2.0 m apart, and each truss is supported by a pin at one end and a roller at the other.
@@ -36,6 +37,7 @@ All members are 6061-T6 aluminum tubes, and I used three sizes to match each mem
 Using three tube sizes instead of one lets me put material where the forces are highest and cut weight elsewhere. All dimensions on the drawing are in meters, and the drawing is not to scale.
 
 > 📄 **Free-Body Diagrams**
+
 <img width="1161.5" height="370" alt="Design 1 Pratt Truss - Loads and Reactions (1)" src="https://github.com/user-attachments/assets/97c0a8e5-f421-46b0-a6b1-72098dbf354d" />
 <img width="651" height="470.5" alt="Design 1 Pratt Truss - Joint Free Body Diagrams (1)" src="https://github.com/user-attachments/assets/fa9ff3a3-f3b9-4990-8e98-e08ed5563282" />
 
@@ -45,7 +47,8 @@ Next I drew a free-body diagram of each joint, starting at the supports and work
 I used the method of sections to double-check the middle members (JK, CD, JD). Members AB and FG turned out to be zero-force members.
 
 > 📄 **Member Force Analysis**
-_Calculation in File at the bottom (Fig.1)_
+
+_Calculation in file at the bottom (Fig.1)_
 
 I found the force in every member using the method of joints. I started at the supports and worked my way inward. I used T for tension and C for compression.
 The results matched what I expected for a Pratt truss. The bottom chord and the diagonals are in tension, and the top chord and the verticals are in compression. The biggest force is 9.38 kN in compression, in the two middle top-chord members (JK and KL). AB and FG carry no force, and DK carries almost none.
@@ -56,6 +59,7 @@ _Table 1: Member forces (kN). Generated with AI from my calculations._
 
 
 > 📄 **Material and Cross-Section Selection**
+
 I chose aluminum alloy 6061-T6 for the bridge because it is light. My goal is the lightest bridge possible. Mass = density × length × area, and the area I need is (F.o.S × F) / yield strength, where F.o.S = 2. So for the same load, the lightest material is the one with the lowest density divided by yield strength.
 For 6061-T6, that ratio is 2710 / 241 ≈ 11. For A36 steel it is about 32, so aluminum gives a much lighter bridge for the same strength requirement.
 Aluminum is also a common real-world choice for light bridges. It resists corrosion, and it is easy to find in tube sizes.
@@ -65,7 +69,7 @@ _Table 2: Material and tube properties. Generated with AI from my calculations._
 
 
 > 📄 **Stress and Buckling Analysis**
-_Calculation in File at the bottom (Fig.2 and Fig.3)_
+_Calculation in file at the bottom (Fig.2 and Fig.3)_
 
 I checked every member two ways: yield and buckling. Tension members only need the yield check. Compression members need both, and for those the smaller F.o.S is the one that counts. I used the forces that include the weight of the bridge.
 Buckling is what limits this member, not yield. So its F.o.S is 2.75, which is above the 2.0 I needed.
@@ -76,7 +80,7 @@ _Table 3: Stress and buckling checks. Generated with AI from my calculations._
 
 
 > 📄 **Deflection**
-_Calculation in File at the bottom (Fig.4)_
+> _Calculation in file at the bottom (Fig.4)_
 
 I found the vertical deflection at midspan (joint D) with the unit-load method. I put a 1 N load straight down at joint D and found the force in every member, called n. Then I added up (F × n × L) / (A × E) for all members, where F is the member force from the real loads, L is the length, A is the tube area, and E = 69,600 MPa.
 I did this for every member group and added them up. The total midspan deflection is 13.95 mm, well under the 25 mm limit, so the design passes. The members near the middle of the truss contribute the most.
@@ -86,6 +90,7 @@ _Table 4: Deflection at midspan, unit-load method. Generated with AI from my cal
 
 
 > 📄 **Total Mass**
+
 _Calculation in File at the bottom (Fig.5)_
 I found the mass of each tube size from its cross-section area and the density of aluminum (2,710 kg/m³):
 
@@ -108,6 +113,7 @@ _Table 5: Mass of the final design. Generated with AI from my calculations._
 
 
 > 📄 **Design Iterations**
+
 I tried three tube designs on the same Pratt truss, all in 6061-T6 aluminum. I compared them on mass per truss and on the buckling F.o.S of JK, the member with the biggest compression force.
 Iteration 1: every member 50 × 4 mm. This was my first design that passed buckling. Mass = 93.28 kg, JK buckling F.o.S = 2.82.
 Iteration 2: every member 60 × 2 mm. A wider tube with a thinner wall gives about the same stiffness with less metal. Mass = 58.81 kg, JK buckling F.o.S = 2.81.
@@ -120,6 +126,7 @@ _Table 6: Design iterations (one truss). Generated with AI from my calculation_
 
 
 > 📄 **Final Design and Recommendations**
+
 My final design is a 12 m Pratt truss with 14 joints and 25 members, made of 6061-T6 aluminum tubes in three sizes (60 × 2, 50 × 1.5, and 35 × 1.5 mm). The bridge uses two identical trusses sitting 2.0 m apart.
 The design meets every requirement. The lowest F.o.S is 2.03, in member CJ (buckling), which is above the 2.0 I needed. The midspan deflection is 13.95 mm, well under the 25 mm limit. The whole bridge has a mass of 68.65 kg, or 34.32 kg per truss.
 A few members only just pass the F.o.S requirement: CJ at 2.03, BI at 2.08, and HI at 2.17. That means those tubes are close to the smallest ones that work, which is what I wanted for a light bridge.
@@ -127,6 +134,7 @@ A few members only just pass the F.o.S requirement: CJ at 2.03, BI at 2.08, and 
 With more time, I would try tube sizes between the ones I used to cut more weight. I would also design the joints and connections, since my analysis assumed pin joints and counted tubes only, so real connections would add weight. I would check for buckling out of the plane of the truss and add bracing between the two trusses. Last, I would analyze the Warren truss and compare its mass to my Pratt design.
 
 _Final Design Drawing_
+
 <img width="455.5" height="480" alt="Design 1 Pratt Truss - Final Drawing (1)" src="https://github.com/user-attachments/assets/050a9eb7-fa4c-408b-8020-4e12ad8a561c" />
 
 
