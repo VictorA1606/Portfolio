@@ -30,11 +30,12 @@ The final design is a planar Pratt truss with a 12 m span, divided into six 2 m 
 All members are 6061-T6 aluminum tubes, and I used three sizes to match each member's load:
 
   60 mm × 2 mm: the six most heavily loaded members (the four central top-chord members IJ, JK, KL, LM, and the end members AH and GN).
+  
   50 mm × 1.5 mm: the four members with moderate loads (HI, MN, BI, FM).
+  
   35 mm × 1.5 mm: the remaining 15 lightly loaded members.
 
 Using three tube sizes instead of one lets me put material where the forces are highest and cut weight elsewhere. All dimensions on the drawing are in meters, and the drawing is not to scale.
-
 
 > 📄 **Free-Body Diagrams**
 
@@ -47,9 +48,7 @@ Next I drew a free-body diagram of each joint, starting at the supports and work
 I used the method of sections to double-check the middle members (JK, CD, JD). Members AB and FG turned out to be zero-force members.
 
 > 📄 **Member Force Analysis**
-
-image: /assets/images/Dimensioned-drawing-1.png
-image: /assets/images/Dimensioned-drawing-2.png
+_Calculation in File at the bottom (Fig.1)_
 
 I found the force in every member using the method of joints. I started at the supports and worked my way inward. I used T for tension and C for compression.
 The results matched what I expected for a Pratt truss. The bottom chord and the diagonals are in tension, and the top chord and the verticals are in compression. The biggest force is 9.38 kN in compression, in the two middle top-chord members (JK and KL). AB and FG carry no force, and DK carries almost none.
@@ -65,7 +64,7 @@ _Table 2: Material and tube properties. Generated with AI from my calculations._
 Image: /assets/
 
 > 📄 **Stress and Buckling Analysis**
-image: /assets/images
+_Calculation in File at the bottom (Fig.2 and Fig.3)_
 
 I checked every member two ways: yield and buckling. Tension members only need the yield check. Compression members need both, and for those the smaller F.o.S is the one that counts. I used the forces that include the weight of the bridge.
 Buckling is what limits this member, not yield. So its F.o.S is 2.75, which is above the 2.0 I needed.
@@ -75,7 +74,7 @@ _Table 3: Stress and buckling checks. Generated with AI from my calculations._
 image: /assets/images/
 
 > 📄 **Deflection**
-image: /assets/images/
+_Calculation in File at the bottom (Fig.4)_
 
 I found the vertical deflection at midspan (joint D) with the unit-load method. I put a 1 N load straight down at joint D and found the force in every member, called n. Then I added up (F × n × L) / (A × E) for all members, where F is the member force from the real loads, L is the length, A is the tube area, and E = 69,600 MPa.
 I did this for every member group and added them up. The total midspan deflection is 13.95 mm, well under the 25 mm limit, so the design passes. The members near the middle of the truss contribute the most.
@@ -84,7 +83,7 @@ _Table 4: Deflection at midspan, unit-load method. Generated with AI from my cal
 image: /assets/images/[table5-deflection]
 
 > 📄 **Total Mass**
-image: /assets/images/
+_Calculation in File at the bottom (Fig.5)_
 I found the mass of each tube size from its cross-section area and the density of aluminum (2,710 kg/m³):
 
 mass per meter = A × density
@@ -92,8 +91,11 @@ mass = mass per meter × total length of that tube size
 
 **Example (60 × 2 mm tube):**
 A = 364.4 mm² = 364.4 × 10⁻⁶ m²
+
 Mass per meter = 364.4 × 10⁻⁶ × 2,710 = 0.988 kg/m
+
 Total length = 12.8 m (JK, KL, IJ, LM at 2 m each, plus AH and GN at 2.4 m each)
+
 Mass = 0.988 × 12.8 = 12.64 kg
 
 I did the same for the other two tube sizes and added them up. One truss has a mass of 34.32 kg, so the whole bridge (two trusses) is 68.65 kg. This counts the tubes only, not connections, bolts, or a deck.
@@ -112,15 +114,6 @@ _Table 6: Design iterations (one truss). Generated with AI from my calculation_
 image: /assets/images/
 
 > 📄 **Final Design and Recommendations**
-My final design is a 12 m Pratt truss with 14 joints and 25 members, made of 6061-T6 aluminum tubes in three sizes (60 × 2, 50 × 1.5, and 35 × 1.5 mm). The bridge uses two identical trusses sitting 2.0 m apart.
-The design meets every requirement. The lowest F.o.S is 2.03, in member CJ (buckling), which is above the 2.0 I needed. The midspan deflection is 13.95 mm, well under the 25 mm limit. The whole bridge has a mass of 68.65 kg, or 34.32 kg per truss.
-A few members only just pass the F.o.S requirement: CJ at 2.03, BI at 2.08, and HI at 2.17. That means those tubes are close to the smallest ones that work, which is what I wanted for a light bridge.
-> 
-With more time, I would try tube sizes between the ones I used to cut more weight. I would also design the joints and connections, since my analysis assumed pin joints and counted tubes only, so real connections would add weight. I would check buckling out of the plane of the truss and add bracing between the two trusses. Last, I would analyze the Warren truss and compare its mass to my Pratt design.
-_Final Design Drawing_
-image: /assets/images/
-
-> 📄 **AI Use Disclosure**
 My final design is a 12 m Pratt truss with 14 joints and 25 members, made of 6061-T6 aluminum tubes in three sizes (60 × 2, 50 × 1.5, and 35 × 1.5 mm). The bridge uses two identical trusses sitting 2.0 m apart.
 The design meets every requirement. The lowest F.o.S is 2.03, in member CJ (buckling), which is above the 2.0 I needed. The midspan deflection is 13.95 mm, well under the 25 mm limit. The whole bridge has a mass of 68.65 kg, or 34.32 kg per truss.
 A few members only just pass the F.o.S requirement: CJ at 2.03, BI at 2.08, and HI at 2.17. That means those tubes are close to the smallest ones that work, which is what I wanted for a light bridge.
