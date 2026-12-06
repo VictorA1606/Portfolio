@@ -1,8 +1,10 @@
 ---
-layout: Portfolio
+layout: Project
 title: Automobile Air-Conditioning System
-description: Converting a car A/C system from R-134a to R-1234yf at the same cooling load
-featured: true   # change to true to always show this project on your home page
+description:  Converting a car A/C system from R-134a to R-1234yf at the same cooling load
+technologies:
+  - Python
+featured: false   # change to true to always show this project on your home page
 image: /assets/images/car-ac-controls.png
 imagealt: Vapor-compression refrigeration cycle with compressor, condenser, expansion valve and evaporator
 ---
