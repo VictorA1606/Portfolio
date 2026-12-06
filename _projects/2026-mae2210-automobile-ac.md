@@ -3,7 +3,7 @@ layout: Portfolio
 title: Automobile Air-Conditioning System
 description: Converting a car A/C system from R-134a to R-1234yf at the same cooling load
 featured: true   # change to true to always show this project on your home page
-image: <img width="398" height="230" alt="OIP" src="https://github.com/user-attachments/assets/e9b3c089-b399-4bfb-8c17-b8c2e439ad62" />
+image: <img width="837" height="503" alt="Screenshot_5-12-2026_223616_www bing com" src="https://github.com/user-attachments/assets/df850e1b-9e8e-4aa8-9941-71dc591a8c62" />
 imagealt: Vapor-compression refrigeration cycle with compressor, condenser, expansion valve and evaporator
 ---
 
