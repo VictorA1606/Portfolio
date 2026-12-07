@@ -28,11 +28,9 @@ The final bridge has a mass of 68.65 kg, a lowest factor of safety of 2.03, and 
 The final design is a planar Pratt truss with a 12 m span, divided into six 2 m panels. The truss is 2.4 m tall, within the 2.0 to 3.0 m height limit. It has 14 joints and 25 members: the bottom chord (A to G), the top chord (H to N), vertical members, and inclined diagonals. The diagonals are 3,124 mm long and sit at about 50.2° from the horizontal. The bridge uses two identical trusses spaced 2.0 m apart, and each truss is supported by a pin at one end and a roller at the other.
 All members are 6061-T6 aluminum tubes, and I used three sizes to match each member's load:
 
-  60 mm × 2 mm: the six most heavily loaded members (the four central top-chord members IJ, JK, KL, LM, and the end members AH and GN).
-  
-  50 mm × 1.5 mm: the four members with moderate loads (HI, MN, BI, FM).
-  
-  35 mm × 1.5 mm: the remaining 15 lightly loaded members.
+-60 mm × 2 mm: the six most heavily loaded members (the four central top-chord members IJ, JK, KL, LM, and the end members AH and GN).
+-50 mm × 1.5 mm: the four members with moderate loads (HI, MN, BI, FM).
+-35 mm × 1.5 mm: the remaining 15 lightly loaded members.
 
 Using three tube sizes instead of one lets me put material where the forces are highest and cut weight elsewhere. All dimensions on the drawing are in meters, and the drawing is not to scale.
 
@@ -92,19 +90,21 @@ _Table 4: Deflection at midspan, unit-load method. Generated with AI from my cal
 > 📄 **Total Mass**
 
 _Calculation in File at the bottom (Fig.5)_
-I found the mass of each tube size from its cross-section area and the density of aluminum (2,710 kg/m³):
+I found the mass of each tube size from its cross-sectional area and the density of aluminum (2,710 kg/m³):
 
 mass per meter = A × density
+
 mass = mass per meter × total length of that tube size
 
 **Example (60 × 2 mm tube):**
-A = 364.4 mm² = 364.4 × 10⁻⁶ m²
 
-Mass per meter = 364.4 × 10⁻⁶ × 2,710 = 0.988 kg/m
+-A = 364.4 mm² = 364.4 × 10⁻⁶ m²
 
-Total length = 12.8 m (JK, KL, IJ, LM at 2 m each, plus AH and GN at 2.4 m each)
+-Mass per meter = 364.4 × 10⁻⁶ × 2,710 = 0.988 kg/m
 
-Mass = 0.988 × 12.8 = 12.64 kg
+-Total length = 12.8 m (JK, KL, IJ, LM at 2 m each, plus AH and GN at 2.4 m each)
+
+-Mass = 0.988 × 12.8 = 12.64 kg
 
 I did the same for the other two tube sizes and added them up. One truss has a mass of 34.32 kg, so the whole bridge (two trusses) is 68.65 kg. This counts the tubes only, not connections, bolts, or a deck.
 
@@ -139,7 +139,9 @@ _Final Design Drawing_
 
 
 > 📄 **Download Files**
-> [AI Use Log.pdf](https://github.com/user-attachments/files/35905938/AI.Use.Log.pdf)
+> 
+> [AI Use Log (1).pdf](https://github.com/user-attachments/files/36002800/AI.Use.Log.1.pdf)
+> 
 > [Truss Bridge CALC 2.0.pdf](https://github.com/user-attachments/files/35906136/Truss.Bridge.CALC.2.0.pdf)
 
 
