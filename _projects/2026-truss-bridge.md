@@ -139,8 +139,8 @@ _Final Design Drawing_
 
 
 > 📄 **Download Files**
-> 
-> [AI Use Log (1).pdf](https://github.com/user-attachments/files/36002836/AI.Use.Log.1.pdf)
+>
+> [AI Use Log (1).pdf](https://github.com/user-attachments/files/36003047/AI.Use.Log.1.pdf)
 > 
 > [Truss Bridge CALC 2.0.pdf](https://github.com/user-attachments/files/35906136/Truss.Bridge.CALC.2.0.pdf)
 
